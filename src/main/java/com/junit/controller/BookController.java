@@ -34,9 +34,6 @@ public class BookController {
 
 System.out.println("Log levels");
 		log.info("Inside Test endpoint");
-		log.error("Test EndPoint");
-		log.debug("Test EndPoint");
-		log.trace("Test EndPoint");
 		return ResponseEntity.ok("Hello, World!");
 	}
 
@@ -51,8 +48,6 @@ System.out.println("Log levels");
 		log.trace("Test EndPoint");
 		log.info("Inside Test endpoint");
 		log.warn("Test EndPoint");
-		log.debug("Test EndPoint");
-		log.trace("Test EndPoint");
 		return ResponseEntity.ok("Welcome to BOOK APPLICARION");
 	}
 
